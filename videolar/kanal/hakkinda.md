@@ -1,7 +1,7 @@
 # Last Logged: kanal metinleri
 
 **Kanal adı:** Last Logged
-**Kullanıcı adı:** @lastlogged (doluysa @lastloggedhistory)
+**Kullanıcı adı:** @thelastlogged
 
 ## Açıklama (kopyala)
 
