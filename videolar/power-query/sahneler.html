@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Power Query short</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:#14231b;background:#0d3b26}
+#bg{position:absolute;inset:-160px;background-image:linear-gradient(#ffffff12 2px,transparent 2px),linear-gradient(90deg,#ffffff12 2px,transparent 2px);background-size:180px 80px}
+.sc{position:absolute;inset:0;visibility:hidden}
+.a{position:absolute}
+.head{position:absolute;left:60px;top:210px;width:960px;color:#fff;font-weight:800;font-size:72px;line-height:1.08;letter-spacing:-2px}
+.step{display:block;font-size:38px;letter-spacing:0;color:#ffd84a;font-weight:700;margin-bottom:12px}
+.win{position:absolute;left:50px;top:460px;width:980px;height:830px;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 30px 70px #0006}
+.bar{height:66px;background:#1d6f45;color:#fff;font-weight:600;font-size:30px;line-height:66px;padding:0 28px}
+.bar.g{background:#e9eeea;color:#26352d}
+.tabs{height:66px;background:#eef3ef;display:flex;font-size:29px;line-height:66px}
+.tabs span{padding:0 21px}.tabs .on{font-weight:700;color:#14673c;box-shadow:inset 0 -6px #1d6f45}
+.grid{display:grid;font-size:29px;font-variant-numeric:tabular-nums}
+.grid div{height:58px;line-height:56px;padding:0 16px;border-right:2px solid #dbe3dd;border-bottom:2px solid #dbe3dd;white-space:nowrap;overflow:hidden}
+.grid .h{background:#1d6f45;color:#fff;font-weight:700}.r{text-align:right}
+.btn{position:absolute;border:2px solid #9fb0a5;border-radius:10px;background:#fff;font-size:32px;font-weight:600;height:76px;line-height:72px;text-align:center}
+.menu{position:absolute;background:#fff;border:2px solid #b9c6bd;border-radius:12px;box-shadow:0 14px 34px #0004;font-size:32px;overflow:hidden}
+.menu div{height:78px;line-height:78px;padding:0 24px;white-space:nowrap}
+.hot{background:#ffe88a!important}
+.file{position:absolute;width:200px;height:216px;text-align:center;font-size:27px;font-weight:600}
+.ic{width:120px;height:146px;margin:0 auto 10px;border-radius:12px;background:#1f8a55;color:#fff;font-size:66px;font-weight:800;line-height:146px;box-shadow:0 8px 18px #0003}
+#cap{position:absolute;left:60px;width:960px;top:1350px;text-align:center}
+#cap span{display:inline-block;max-width:840px;background:#fff;color:#0d2a1b;border-radius:20px;padding:20px 32px;font-size:52px;line-height:1.2;font-weight:700;text-wrap:balance}
+#prog{position:absolute;left:0;top:0;height:12px;background:#ffd84a}
+#cur{transform-origin:0 0;position:absolute;left:0;top:0;width:74px;z-index:9}
+#rip{position:absolute;left:0;top:0;width:110px;height:110px;margin:-55px;border:9px solid #e2622b;border-radius:50%;z-index:8}
+</style></head><body><div id="bg"></div>
+
+<div class="sc" id="s0"><div class="head" style="font-size:108px;top:230px" id="hk">Still copying 12 files by hand?</div><div id="pile"></div></div>
+
+<div class="sc" id="s1"><div class="head">Open, copy,<br>paste, repeat…</div>
+ <div class="a" id="src" style="left:60px;top:470px;width:680px;height:400px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px #0006"><div class="bar g" id="srcn"></div><div class="grid" id="srcg" style="grid-template-columns:1.2fr 1.4fr 1fr"></div></div>
+ <div class="a" id="dst" style="left:340px;top:820px;width:680px;height:414px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px #0006"><div class="bar">Annual report</div><div class="grid" id="dstg" style="grid-template-columns:1.2fr 1.4fr 1fr"></div></div>
+ <div class="a" id="chip" style="background:#ffe88a;border:3px dashed #a07b00;border-radius:12px;padding:16px 30px;font-size:36px;font-weight:700"></div>
+ <div class="a" id="cnt" style="left:60px;top:1010px;color:#ffd84a;font-weight:800;font-size:100px;letter-spacing:-3px"></div></div>
+
+<div class="sc" id="s2"><div class="head" id="pq1" style="top:520px;font-size:150px;letter-spacing:-6px">Power<br>Query</div><div class="a" id="pq2" style="left:64px;top:890px;width:900px;color:#d5eadd;font-size:58px;text-wrap:balance;line-height:1.3;font-weight:600">The data-combining tool built into Excel</div></div>
+
+<div class="sc" id="s3"><div class="head"><span class="step">Step 1</span>Put them in one folder</div>
+ <div class="win"><div class="bar g">Sales</div><div id="fold"></div></div></div>
+
+<div class="sc" id="s4"><div class="head"><span class="step">Step 2</span>Point Excel at the folder</div>
+ <div class="win"><div class="bar">Annual report – Excel</div><div class="tabs"><span>File</span><span>Home</span><span>Insert</span><span>Formulas</span><span id="tVeri">Data</span><span>Review</span></div>
+ <div class="a" id="rib" style="left:0;top:132px;width:980px;height:130px;background:#f8faf8;border-bottom:2px solid #cfd9d2"><div class="btn" id="bVA" style="left:24px;top:26px;width:210px">Get Data ▾</div><div class="btn" style="left:256px;top:26px;width:280px">Refresh All</div></div>
+ <div class="grid" id="eg" style="position:absolute;top:262px;width:980px;grid-template-columns:repeat(5,1fr)"></div>
+ <div class="menu" id="m1" style="left:24px;top:242px;width:400px"><div id="mD">From File <b style="float:right">›</b></div><div>From Database <b style="float:right">›</b></div><div>From Azure <b style="float:right">›</b></div></div>
+ <div class="menu" id="m2" style="left:430px;top:242px;width:440px"><div>From Excel Workbook</div><div>From Text/CSV</div><div id="mK">From Folder</div></div>
+ </div></div>
+
+<div class="sc" id="s5"><div class="head"><span class="step">Step 3</span>Choose Combine & Load</div>
+ <div class="win"><div class="bar g">Sales</div><div class="grid" id="lst" style="grid-template-columns:2fr 1fr 1.4fr;font-size:28px"></div>
+ <div class="a" style="left:0;bottom:0;width:980px;height:124px;background:#f3f6f3;border-top:2px solid #cfd9d2"></div>
+ <div class="btn" id="bB" style="left:330px;bottom:24px;width:230px;background:#1d6f45;color:#fff;border-color:#1d6f45">Combine ▾</div><div class="btn" style="left:580px;bottom:24px;width:170px">Load</div><div class="btn" style="left:770px;bottom:24px;width:170px">Cancel</div>
+ <div class="menu" id="m3" style="left:330px;bottom:106px;width:470px"><div>Combine & Transform Data</div><div id="mBY">Combine & Load</div></div></div></div>
+
+<div class="sc" id="s6"><div class="head"><span class="step">Step 4</span>Pick the sheet, click OK</div>
+ <div class="win"><div class="bar g">Combine Files</div>
+ <div class="a" style="left:28px;top:96px;font-size:30px">Example File: <b>First file</b></div>
+ <div class="a" style="left:28px;top:160px;width:300px;height:510px;border:2px solid #cfd9d2;font-size:32px"><div style="padding:16px 18px;color:#4d6156">Parameter1</div><div id="sy" style="padding:16px 18px 16px 44px;font-weight:600">Sheet1</div></div>
+ <div class="grid" id="prv" style="position:absolute;left:350px;top:160px;width:602px;grid-template-columns:1.2fr 1.3fr 1fr;border-left:2px solid #dbe3dd"></div>
+ <div class="btn" id="bT" style="left:560px;bottom:28px;width:190px;background:#1d6f45;color:#fff;border-color:#1d6f45">OK</div><div class="btn" style="left:770px;bottom:28px;width:182px">Cancel</div></div></div>
+
+<div class="sc" id="s7"><div class="head" id="h7"></div>
+ <div class="win"><div class="bar">Annual report – Excel</div><div class="tabs"><span>File</span><span>Home</span><span>Insert</span><span>Formulas</span><span class="on">Data</span><span>Review</span></div>
+ <div class="a" style="left:0;top:132px;width:980px;height:110px;background:#f8faf8"><div class="btn" style="left:24px;top:16px;width:210px">Get Data ▾</div><div class="btn" id="bY" style="left:256px;top:16px;width:280px">Refresh All</div></div>
+ <div class="a" style="left:0;top:242px;width:980px;height:522px;overflow:hidden"><div class="grid" id="res" style="grid-template-columns:1.5fr 1.2fr 1.2fr 1fr"></div><div class="grid a" id="resh" style="left:0;top:0;width:980px;grid-template-columns:1.5fr 1.2fr 1.2fr 1fr"></div></div>
+ <div class="a" style="left:0;bottom:0;width:980px;height:66px;background:#1d6f45;color:#fff;font-size:34px;font-weight:700;line-height:66px;padding-left:28px" id="rc"></div></div>
+ <div class="a" id="shade" style="left:50px;top:460px;width:980px;height:830px;border-radius:22px;background:#0d3b26d9"></div>
+ <div class="a" id="fb" style="left:330px;top:850px;width:420px;height:300px"><div class="a" style="left:0;top:0;width:180px;height:80px;border-radius:18px;background:#d9a916"></div><div class="a" style="left:0;top:36px;width:420px;height:264px;border-radius:18px;background:#d9a916"></div></div>
+ <div class="file" id="nf" style="left:440px;top:600px"><div class="ic" style="background:#e2622b">X</div><span style="white-space:nowrap;display:inline-block;margin-left:-20px;background:#fff;border-radius:8px;padding:4px 12px">January 2027</span></div>
+ <div class="a" id="ff" style="left:330px;top:940px;width:420px;height:210px;border-radius:18px;background:#ffd84a;font-size:46px;font-weight:800;text-align:center;line-height:210px">Sales</div></div>
+
+<div class="sc" id="s8"><div class="head" id="e1" style="top:420px;font-size:112px;letter-spacing:-4px">Set it up once.<br>Refresh monthly.</div>
+ <div class="a" id="e2" style="left:64px;top:760px;width:900px;color:#d5eadd;font-size:39px;line-height:1.7;font-weight:600">Data → Get Data → From File → From Folder<br>Combine & Load<br>Refresh All</div>
+ <div class="a" style="left:64px;top:1210px;width:900px;color:#d5eadd;font-size:32px">Illustrated screens. Menus vary by Excel version.</div></div>
+
+<div id="rip"></div><svg id="cur" viewBox="0 0 24 30"><path d="M2 1v22l6-5 4 10 4-2-4-9h8z" fill="#111" stroke="#fff" stroke-width="1.8"/></svg>
+<div id="cap"><span></span></div><div id="prog"></div>
+<script>
+const $=i=>document.getElementById(i),cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),
+P=(t,a,d=.45)=>{const x=cl((t-a)/d);return 1-Math.pow(1-x,3)},IO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,
+L=(a,b,x)=>a+(b-a)*x,st=(e,o,x=0,y=0,s=1,r=0)=>{e.style.opacity=o;e.style.transform=`translate(${x}px,${y}px) scale(${s}) rotate(${r}deg)`};
+const AY=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const UR=['Notebook','Pen','Binder','Eraser','Bag'],pd=n=>String(n).padStart(2,'0'),fmt=n=>String(n).replace(/\B(?=(\d{3})+$)/g,',');
+const row=(m,i,y=2026)=>[`${pd(m+1)}/${pd(1+i*2)}/${y}`,UR[(m*2+i*3)%5],'$'+fmt(420+(m*733+i*1291)%6100)];
+const cells=(rs,h)=>(h?h.map((x,i)=>`<div class="h ${i==h.length-1?'r':''}">${x}</div>`).join(''):'')+rs.map(r=>r.map((x,i)=>`<div class="${i==r.length-1?'r':''}">${x}</div>`).join('')).join('');
+const H=['Date','Product','Amount'];
+// sahne başlangıçları
+const SC=[0,3,10,14,20,29,37,43,55,60];
+const CAPS=[[0.2,3,'Same chore every month end?'],[3.2,6.4,'Open a file, copy the rows, paste them in'],[6.4,10,'Then do it 11 more times'],[10.2,14,'Let Power Query do it instead'],
+[14.2,17,'Move all 12 files into one folder'],[17,20,'Keep the column headers identical'],[20.2,22.6,'In Excel, open the Data tab'],[22.6,26,'Get Data, then From File'],[26,29,'Click From Folder and pick your folder'],
+[29.2,32.6,'Excel lists every file in the folder'],[32.6,37,'Open the Combine menu, choose Combine & Load'],[37.2,40,'Select the sheet that holds your data'],[40,43,'Click OK'],
+[43.3,47.5,'12 files, now in one table'],[47.5,51,'New month? Drop the file in the folder'],[51,55,'Hit Refresh All and the table updates'],[55.2,60,'Save this for your next month end']];
+// imleç: [t, hedef, tık?]
+const CUR=[[20.6,null],[21.6,'tVeri',1],[23.4,'bVA',1],[25,'mD',1],[27.2,'mK',1],[29.6,null],[33.3,'bB',1],[35.4,'mBY',1],[37.6,null],[39,'sy',1],[41.3,'bT',1],[50.3,null],[51.8,'bY',1]];
+const CLICKS=CUR.filter(c=>c[2]).map(c=>c[0]);
+window.META={CAPS,CLICKS,SC};
+// kurulum
+let pile=[];AY.forEach((a,i)=>{const d=document.createElement('div');d.className='file';d.innerHTML=`<div class="ic">X</div><span style="color:#fff">${a}</span>`;d.style.left=(70+(i%4)*245)+'px';d.style.top=(620+Math.floor(i/4)*232)+'px';$('pile').append(d);pile.push(d)});
+let fo=[];AY.forEach((a,i)=>{const d=document.createElement('div');d.className='file';d.innerHTML=`<div class="ic">X</div>${a}`;d.style.left=(24+(i%4)*240)+'px';d.style.top=(96+Math.floor(i/4)*240)+'px';$('fold').append(d);fo.push(d)});
+$('eg').innerHTML='<div></div>'.repeat(50);
+$('lst').innerHTML=cells(AY.slice(0,10).map(a=>[a+' 2026','.xlsx','Sales']),['Name','Extension','Folder']);
+$('prv').innerHTML=cells([0,1,2,3,4,5,6].map(i=>row(0,i)),H);
+const RH=['File','Date','Product','Amount'];
+const all=[];AY.forEach((a,m)=>{for(let i=0;i<4;i++)all.push([a+' 2026',...row(m,i)])});
+const nw=[];for(let i=0;i<4;i++)nw.push(['January 2027',...row(0,i+3,2027)]);
+$('res').innerHTML=cells(all.concat(nw),RH);$('resh').innerHTML=cells([],RH);
+const resC=[...$('res').children].slice(4),newC=resC.slice(all.length*4);newC.forEach(c=>c.style.background='#ffe88a');
+const pos=id=>{if(!id)return[620,1180];const r=$(id).getBoundingClientRect();return[r.left+r.width*.55,r.top+r.height*.55]};
+const hot=(id,on)=>$(id).classList.toggle('hot',on);
+window.render=t=>{
+ let k=0;while(k<8&&t>=SC[k+1])k++;const u=t-SC[k];
+ for(let i=0;i<9;i++)$('s'+i).style.visibility=i==k?'visible':'hidden';
+ $('bg').style.transform=`translate(${-(t*6)%180}px,${-(t*4)%80}px)`;$('prog').style.width=t/60*1080+'px';
+ const sc=$('s'+k),w=sc.querySelector('.win');if(w){const p=k==7||k==5||k==6?1:P(u,0,.5);w.style.transform=`translateY(${L(90,0,p)}px)`;w.style.opacity=p}
+ const h=sc.querySelector('.head');if(k)st(h,P(u,0,.35),L(-50,0,P(u,0,.45)));
+ if(k==0)pile.forEach((d,i)=>{const p=P(u,-.75+i*.1,.35);st(d,cl(p*2),0,L(-260,0,p),1,L(i%2?14:-14,(i%3-1)*3,p))});
+ if(k==1){ // gittikçe hızlanan kopyala-yapıştır
+  const T=[0,1.7,3,3.9,4.6,5.1,5.5,5.8,6.05,6.3,6.5,6.7,7.4];let n=0;while(n<11&&u>=T[n+1])n++;const v=cl((u-T[n])/(T[n+1]-T[n])),m=IO(cl((v-.25)/.5));
+  $('srcn').textContent=AY[n]+' 2026.xlsx';$('srcg').innerHTML=cells([0,1,2,3].map(i=>row(n,i)),H);
+  [...$('srcg').children].slice(3).forEach(c=>c.style.background=v>.12?'#ffe88a':'');
+  const done=[];for(let q=0;q<=(v>.78?n:n-1);q++)for(let i=0;i<2;i++)done.push(row(q,i));$('dstg').innerHTML=cells(done.slice(-5),H);
+  $('chip').textContent=AY[n]+' rows';const on=v>.2&&v<.8;$('chip').style.opacity=on?1:0;$('chip').style.left=L(220,520,m)+'px';$('chip').style.top=L(620,1010,m)+'px';
+  $('cnt').textContent=(n+1)+'/12'}
+ if(k==2)st($('pq2'),P(u,.5),0,L(40,0,P(u,.5)));
+ if(k==3)fo.forEach((d,i)=>{const p=P(u,.4+i*.14,.5);st(d,cl(p*2),L(300,0,p),L(-520,0,p),1,L(20,0,p))});
+ if(k==4){$('tVeri').className=t>=21.6?'on':'';$('rib').style.opacity=P(t,21.6,.2);const a=P(t,23.4,.2)*(t<27.6),b=P(t,25,.2)*(t<27.6);st($('m1'),a,0,L(-14,0,a));st($('m2'),b,L(-14,0,b));hot('mD',t>24.6);hot('mK',t>26.7);hot('bVA',t>22.9)}
+ if(k==5){[...$('lst').children].forEach((c,i)=>c.style.opacity=P(u,.2+Math.floor(i/3)*.07,.25));const a=P(t,33.3,.2);st($('m3'),a,0,L(14,0,a));hot('mBY',t>34.9)}
+ if(k==6){hot('sy',t>=39);$('prv').style.opacity=P(t,39,.3)}
+ if(k==7){const B=47.5,ref=t>=52.6;$('h7').innerHTML=t<B?'The result:<br>one table':'<span class="step">Next month</span>Drop it in, refresh';
+  if(t>=B)st($('h7'),P(t,B,.35),L(-50,0,P(t,B,.45)));
+  const load=cl(u/1.6),rows=ref?Math.round(L(2880,3120,P(t,52.6,.7))):Math.round(2880*load);
+  resC.forEach((c,i)=>c.style.visibility=Math.floor(i/4)<all.length?(u*30>Math.floor(i/4)?'':'hidden'):(ref?'':'hidden'));
+  const mx=(all.length+1)*58-522;const sy=L(0,mx,IO(cl((u-.8)/3)))+(ref?4*58*P(t,52.6,.7):0);$('res').style.transform=`translateY(${-sy}px)`;
+  $('rc').textContent=t>=51.8&&!ref?'Refreshing…':fmt(rows)+' rows · '+(ref?13:12)+' files';hot('bY',t>51.3&&t<52.6);
+  const p=P(t,48,.6),q=IO(cl((t-49.4)/.7));const o=P(t,47.7,.3)*(1-P(t,50.1,.3));['shade','fb','ff'].forEach(i=>$(i).style.opacity=o);st($('nf'),t<48?0:cl(p*2)*o,0,L(-120,0,p)+q*330)}
+ if(k==8){st($('e2'),P(u,.5),0,L(40,0,P(u,.5)))}
+ // imleç
+ let ci=-1;for(let i=0;i<CUR.length;i++)if(t>=CUR[i][0])ci=i;
+ const vis=(t>20.6&&t<28.6)||(t>29.6&&t<36.6)||(t>37.6&&t<42.6)||(t>50.3&&t<53.4);$('cur').style.opacity=vis?1:0;$('rip').style.opacity=0;
+ if(vis){const A=CUR[ci],B=CUR[ci+1];let p=pos(A[1]);if(B&&B[0]-t<.8&&B[1]){const q=pos(B[1]),m=IO(1-(B[0]-t)/.8);p=[L(p[0],q[0],m),L(p[1],q[1],m)]}
+  const press=A[2]?cl(1-(t-A[0])/.18):0;$('cur').style.transform=`translate(${p[0]}px,${p[1]}px) scale(${1-.15*press})`;
+  if(A[2]&&t-A[0]<.45){const r=(t-A[0])/.45;$('rip').style.opacity=1-r;$('rip').style.transform=`translate(${p[0]}px,${p[1]}px) scale(${.3+r})`}}
+ const c=CAPS.find(c=>t>=c[0]&&t<c[1]),s=$('cap').firstChild;s.style.opacity=c?1:0;if(c){s.textContent=c[2];s.style.transform=`scale(${L(.94,1,P(t,c[0],.18))})`}
+};
+render(0);
+</script></body></html>

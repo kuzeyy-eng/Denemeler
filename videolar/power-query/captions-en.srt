@@ -1,0 +1,67 @@
+1
+00:00:00,200 --> 00:00:03,000
+Same chore every month end?
+
+2
+00:00:03,200 --> 00:00:06,400
+Open a file, copy the rows, paste them in
+
+3
+00:00:06,400 --> 00:00:10,000
+Then do it 11 more times
+
+4
+00:00:10,200 --> 00:00:14,000
+Let Power Query do it instead
+
+5
+00:00:14,200 --> 00:00:17,000
+Move all 12 files into one folder
+
+6
+00:00:17,000 --> 00:00:20,000
+Keep the column headers identical
+
+7
+00:00:20,200 --> 00:00:22,600
+In Excel, open the Data tab
+
+8
+00:00:22,600 --> 00:00:26,000
+Get Data, then From File
+
+9
+00:00:26,000 --> 00:00:29,000
+Click From Folder and pick your folder
+
+10
+00:00:29,200 --> 00:00:32,600
+Excel lists every file in the folder
+
+11
+00:00:32,600 --> 00:00:37,000
+Open the Combine menu, choose Combine & Load
+
+12
+00:00:37,200 --> 00:00:40,000
+Select the sheet that holds your data
+
+13
+00:00:40,000 --> 00:00:43,000
+Click OK
+
+14
+00:00:43,300 --> 00:00:47,500
+12 files, now in one table
+
+15
+00:00:47,500 --> 00:00:51,000
+New month? Drop the file in the folder
+
+16
+00:00:51,000 --> 00:00:55,000
+Hit Refresh All and the table updates
+
+17
+00:00:55,200 --> 00:01:00,000
+Save this for your next month end
