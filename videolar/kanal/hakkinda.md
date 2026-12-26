@@ -11,4 +11,4 @@ Last Logged goes back to the original reports to separate what was written down 
 
 Know a detail we missed? Leave it in the comments, with your source.
 
-Drawn and animated for this channel. Narrated with an AI clone of the creator's own voice.
+Drawn and animated for this channel. Narrated with AI voices.
