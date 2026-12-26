@@ -1,2 +1,5 @@
 # Kişisel ses kayıtları: depo herkese açık olduğu için yüklenmez
 videolar/**/ses-denemeleri/*Kuzey*
+videolar/flannan/ses/
+videolar/flannan/*.mp4
+videolar/flannan/gecici/
