@@ -35,7 +35,7 @@ while x0<T:
 r=int(4*R);mz[:r]*=np.linspace(0,1,r)[:,None]**2;r=int(8*R);mz[-r:]*=np.linspace(1,0,r)[:,None]**2
 mz*=.5/np.abs(mz).max();yaz(C+'/m.wav',mz);yaz(C+'/v.wav',v[:,None])
 lv=lufs(C+'/v.wav')[0]+3.01;lm,_=lufs(C+'/m.wav');gv=10**((SES-lv)/20);gm=10**((SES-FARK-lm)/20)
-v2=v*gv;tepe=.80;ust=np.abs(v2)>tepe;v2=np.where(ust,np.sign(v2)*(tepe+(1-tepe)*.7*np.tanh((np.abs(v2)-tepe)/((1-tepe)*.7))),v2)
+v2=v*gv;tepe=.62;ust=np.abs(v2)>tepe;v2=np.where(ust,np.sign(v2)*(tepe+.20*np.tanh((np.abs(v2)-tepe)/(.20))),v2)
 yaz(C+'/muzik.wav',mz*gm);yaz(C+'/tam.wav',v2[:,None]+mz*gm)
 json.dump(Z,open(C+'/bjorling-zaman.json','w'),ensure_ascii=False)
 for a,b in(('tam','bjorling-tam-muzikli'),('muzik','bjorling-yalniz-muzik')):
