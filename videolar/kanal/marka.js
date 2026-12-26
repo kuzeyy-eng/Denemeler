@@ -1,0 +1,12 @@
+// Last Logged marka görselleri: node marka.js -> profil.png (800x800), kapak.png (2560x1440)
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),D=__dirname;
+const p=await b.newPage({viewport:{width:1920,height:1080},deviceScaleFactor:4/3});await p.goto('file://'+D+'/../flannan/film.html');await p.evaluate(()=>document.fonts.ready);
+await p.evaluate(()=>{Kr.setAttribute('opacity',0);E.innerHTML='';Yn.innerHTML=gok()+yildiz(3)+`<g transform="translate(1335 690) scale(.5)">${fener(-40,-238,.95,.9)}<path d="${ADAP}" fill="${C.l2}" stroke="${C.k}" stroke-width="7"/><path d="${ADAP}" fill="url(#h)" opacity=".6"/></g>`+deniz(3,690)+vapur(200,682,.5,3)+TB(400,520,'Last Logged',112)+T(404,585,'History’s disappearances,',36)+T(404,632,'from the original records.',36)});
+await p.screenshot({path:D+'/kapak.png'});
+const q=await b.newPage({viewport:{width:800,height:800}});
+await q.setContent(`<body style="margin:0"><svg width="800" height="800" viewBox="0 0 800 800"><rect width="800" height="800" fill="#142a37"/><g stroke-linejoin="round" stroke-linecap="round"><path d="M120 250Q260 200 400 262Q540 200 680 250V570Q540 520 400 584Q260 520 120 570Z" fill="#e8eef0" stroke="#0c1a24" stroke-width="16"/><path d="M400 262V584" stroke="#0c1a24" stroke-width="12"/><g fill="none" stroke="#5f7674" stroke-width="22"><path d="M178 312Q260 286 342 316M178 386Q260 360 342 390M178 460Q260 434 342 464"/></g><path d="M458 316Q500 298 548 296" fill="none" stroke="#d9604a" stroke-width="30"/><circle cx="612" cy="299" r="15" fill="#d9604a"/></g></svg>`);
+await q.screenshot({path:D+'/profil.png'});
+// önizleme: gerçek kullanım boyutları
+const o=await b.newPage({viewport:{width:1400,height:900}});const u=f=>'data:image/png;base64,'+require('fs').readFileSync(D+'/'+f).toString('base64');
+await o.setContent(`<body style="margin:20px;background:#fff;font-family:Inter"><div style="width:1280px;height:212px;border-radius:12px;background:url(${u('kapak.png')}) center/1280px"></div><br><div style="width:390px;height:107px;background:url(${u('kapak.png')}) center/646px"></div><br><img src="${u('profil.png')}" style="width:160px;border-radius:50%"> <img src="${u('profil.png')}" style="width:48px;border-radius:50%"> <img src="${u('profil.png')}" style="width:24px;border-radius:50%"> <img src="${u('kapak.png')}" style="width:560px;float:right">`);
+await o.screenshot({path:process.argv[2]});await b.close()})()
