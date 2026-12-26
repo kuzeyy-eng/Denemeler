@@ -14,6 +14,7 @@ Okunanlar: Kobalenko (Explorersweb), Harper (Nunatsiaq News), Wikipedia.
 
 ## Yayından önce kaynağı sorulacaklar
 1. (Çözüldü: 06. parçada tırnaksız anlatıma çevrildi ve yeniden okutuldu.) Clarence Head cümlesi: metinde "fifty miles off ... information relative to our fate during the winter"; Kobalenko'da "75 kilometers from here ... a message ... concerning our life during the winter".
-2. Enkaz: metin 1894'te izinin kalmadığını söylüyor; Wikipedia aynı yıl enkazın bulunduğunu yazıyor.
-3. Ohlin'in gemisi: metinde Falcon; Harper Eclipse yazıyor.
-4. Bu üç kaynakta bulunamayanlar: Aurora'nın kıyıya 20 mil kala durması, haberin kasımda İsveç'e ulaşması, Nordenskiöld'ün komiteye başkanlığı, Nilsson, 18 gün aralığı, 7-8 Ağustos aramaları ve sekiz millik buz yürüyüşü, gümüş saat ile bitki presi, gece yarısı güneşinde cenaze.
+2. (Çözüldü: 08. parçada "accounts differ" diye yumuşatıldı.) Enkaz: metin 1894'te izinin kalmadığını söylüyor; Wikipedia aynı yıl enkazın bulunduğunu yazıyor.
+3. (Çözüldü: 08. parçada gemi adı ve gün sayısı çıkarıldı.) Ohlin'in gemisi: metinde Falcon; Harper Eclipse yazıyor.
+4. Bu üç kaynakta bulunamayanlar: Aurora'nın kıyıya 20 mil kala durması, haberin kasımda İsveç'e ulaşması, Nordenskiöld'ün komiteye başkanlığı, Nilsson, 7-8 Ağustos aramaları ve sekiz millik buz yürüyüşü, gümüş saat ile bitki presi, gece yarısı güneşinde cenaze.
+5. (Çözüldü) 06. parçadaki yiyecek alıntısı tırnaksız anlatıma çevrildi.
