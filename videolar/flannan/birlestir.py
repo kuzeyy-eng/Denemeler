@@ -1,7 +1,7 @@
 # Bölümleri nefes boşluklarıyla birleştirir; müzik ve deniz sesini üretir; zaman.js ve altyazı yazar
 import json,re,subprocess,os,wave,numpy as np
 D=os.path.dirname(os.path.abspath(__file__))+'/';R=44100
-PARA,BOL,BAS,SON=.75,1.9,1.6,9.0
+PARA,BOL,BAS,SON=.75,1.9,4.1,9.0  # BAS: ilk 3-4 saniyede kapak görünür
 def oku(f):return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','loudnorm=I=-17:TP=-2:LRA=9','-ar',str(R),'-ac','1','-f','f32le','-'],capture_output=True).stdout,np.float32)
 par=[np.zeros(int(BAS*R),np.float32)];T=BAS;SEC=[];SUB=[]
 GERI={'Ellan More':'Eilean Mòr','Arktor':'Archtor'}

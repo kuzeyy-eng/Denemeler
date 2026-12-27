@@ -1,788 +1,788 @@
 1
-00:00:01,600 --> 00:00:05,320
+00:00:04,100 --> 00:00:07,820
 On the seventh of December, 1900, a lighthouse keeper
 
 2
-00:00:05,320 --> 00:00:08,050
+00:00:07,820 --> 00:00:10,550
 named James Ducat made an odd remark.
 
 3
-00:00:08,830 --> 00:00:12,560
+00:00:11,330 --> 00:00:15,060
 He was stationed on an uninhabited island in the North Atlantic.
 
 4
-00:00:12,590 --> 00:00:15,870
+00:00:15,090 --> 00:00:18,370
 If anything went wrong, he could hang a signal from the tower and
 
 5
-00:00:15,870 --> 00:00:19,240
+00:00:18,370 --> 00:00:21,740
 hope that someone on the coast, miles away, would notice.
 
 6
-00:00:19,630 --> 00:00:23,960
+00:00:22,130 --> 00:00:26,460
 Ducat told his superintendent that he almost wished he had a reason to use it.
 
 7
-00:00:24,190 --> 00:00:26,520
+00:00:26,690 --> 00:00:29,020
 Just to find out how soon it would be seen.
 
 8
-00:00:26,590 --> 00:00:28,800
+00:00:29,090 --> 00:00:31,300
 And how soon anyone would act.
 
 9
-00:00:29,740 --> 00:00:32,550
+00:00:32,240 --> 00:00:35,050
 Eight days later, his lighthouse went dark.
 
 10
-00:00:33,530 --> 00:00:35,700
+00:00:36,030 --> 00:00:38,200
 It stayed dark for eleven nights.
 
 11
-00:00:36,010 --> 00:00:39,540
+00:00:38,510 --> 00:00:42,040
 When a boat finally came, all three keepers were gone.
 
 12
-00:00:41,000 --> 00:00:42,850
+00:00:43,500 --> 00:00:45,350
 You may have heard this story before.
 
 13
-00:00:43,000 --> 00:00:44,280
+00:00:45,500 --> 00:00:46,780
 The half-eaten meal.
 
 14
-00:00:44,280 --> 00:00:45,640
+00:00:46,780 --> 00:00:48,140
 The overturned chair.
 
 15
-00:00:45,640 --> 00:00:48,210
+00:00:48,140 --> 00:00:50,710
 The terrifying last entries in the logbook.
 
 16
-00:00:48,600 --> 00:00:50,290
+00:00:51,100 --> 00:00:52,790
 Most of that never happened.
 
 17
-00:00:50,520 --> 00:00:54,850
+00:00:53,020 --> 00:00:57,350
 What the original reports describe is stranger, and much sadder.
 
 18
-00:00:56,420 --> 00:00:59,300
+00:00:58,920 --> 00:01:01,800
 The Flannan Isles lie about twenty miles west of
 
 19
-00:00:59,300 --> 00:01:02,180
+00:01:01,800 --> 00:01:04,680
 Lewis, in Scotland's Outer Hebrides.
 
 20
-00:01:02,180 --> 00:01:05,140
+00:01:04,680 --> 00:01:07,640
 Past them, there is little but open Atlantic.
 
 21
-00:01:05,140 --> 00:01:09,020
+00:01:07,640 --> 00:01:11,520
 The largest, Eilean Mòr, covers about thirty-eight acres.
 
 22
-00:01:09,020 --> 00:01:11,870
+00:01:11,520 --> 00:01:14,370
 Its cliffs rise straight out of the sea.
 
 23
-00:01:12,410 --> 00:01:16,490
+00:01:14,910 --> 00:01:18,990
 In the late 1890s, builders hauled every stone, every barrel
 
 24
-00:01:16,490 --> 00:01:19,730
+00:01:18,990 --> 00:01:22,230
 and every beam up those cliffs from supply boats.
 
 25
-00:01:19,730 --> 00:01:23,530
+00:01:22,230 --> 00:01:26,030
 The result was a white tower, seventy-five feet tall.
 
 26
-00:01:23,530 --> 00:01:27,290
+00:01:26,030 --> 00:01:29,790
 It was first lit on the seventh of December, 1899.
 
 27
-00:01:27,290 --> 00:01:30,540
+00:01:29,790 --> 00:01:33,040
 Two white flashes, every thirty seconds.
 
 28
-00:01:31,080 --> 00:01:35,040
+00:01:33,580 --> 00:01:37,540
 There were two places to land, one on the east side and one on the west.
 
 29
-00:01:35,040 --> 00:01:37,560
+00:01:37,540 --> 00:01:40,060
 You used whichever one the sea allowed.
 
 30
-00:01:37,560 --> 00:01:38,920
+00:01:40,060 --> 00:01:41,420
 Remember the west landing.
 
 31
-00:01:38,920 --> 00:01:40,330
+00:01:41,420 --> 00:01:42,830
 We are going to need it.
 
 32
-00:01:41,900 --> 00:01:45,670
+00:01:44,400 --> 00:01:48,170
 In December 1900, three men were on duty.
 
 33
-00:01:46,490 --> 00:01:50,170
+00:01:48,990 --> 00:01:52,670
 James Ducat, the principal keeper, was forty-four.
 
 34
-00:01:50,170 --> 00:01:52,770
+00:01:52,670 --> 00:01:55,270
 He had been in the service for twenty-two years,
 
 35
-00:01:52,770 --> 00:01:55,460
+00:01:55,270 --> 00:01:57,960
 and he had a wife and four children.
 
 36
-00:01:56,120 --> 00:01:59,570
+00:01:58,620 --> 00:02:02,070
 Thomas Marshall was his assistant, a former seaman.
 
 37
-00:02:00,150 --> 00:02:03,310
+00:02:02,650 --> 00:02:05,810
 And Donald McArthur was not supposed to be there at all.
 
 38
-00:02:03,310 --> 00:02:07,030
+00:02:05,810 --> 00:02:09,530
 He was an occasional keeper, filling in for a man on sick leave.
 
 39
-00:02:07,030 --> 00:02:09,520
+00:02:09,530 --> 00:02:12,020
 He had a wife and two children.
 
 40
-00:02:10,100 --> 00:02:14,270
+00:02:12,600 --> 00:02:16,770
 A fourth man, Joseph Moore, was taking his turn ashore.
 
 41
-00:02:14,850 --> 00:02:17,490
+00:02:17,350 --> 00:02:19,990
 On the seventh of December, superintendent Robert
 
 42
-00:02:17,490 --> 00:02:19,970
+00:02:19,990 --> 00:02:22,470
 Muirhead visited with the relief boat.
 
 43
-00:02:19,970 --> 00:02:21,250
+00:02:22,470 --> 00:02:23,750
 He knew these men.
 
 44
-00:02:21,250 --> 00:02:24,210
+00:02:23,750 --> 00:02:26,710
 He had recommended them for the station himself.
 
 45
-00:02:24,210 --> 00:02:26,490
+00:02:26,710 --> 00:02:28,990
 Before leaving, he shook their hands.
 
 46
-00:02:26,490 --> 00:02:30,140
+00:02:28,990 --> 00:02:32,640
 He would later write that he was the last person ever to do so.
 
 47
-00:02:31,710 --> 00:02:34,670
+00:02:34,210 --> 00:02:37,170
 On the fifteenth of December, around midnight, a
 
 48
-00:02:34,670 --> 00:02:37,550
+00:02:37,170 --> 00:02:40,050
 steamer called the Archtor passed the islands.
 
 49
-00:02:37,550 --> 00:02:39,430
+00:02:40,050 --> 00:02:41,930
 Her captain looked for the light.
 
 50
-00:02:39,430 --> 00:02:41,470
+00:02:41,930 --> 00:02:43,970
 He was sure he should have seen it.
 
 51
-00:02:41,470 --> 00:02:43,080
+00:02:43,970 --> 00:02:45,580
 He saw nothing.
 
 52
-00:02:43,620 --> 00:02:46,820
+00:02:46,120 --> 00:02:49,320
 The ship reached port, and the missing light was reported.
 
 53
-00:02:46,820 --> 00:02:49,980
+00:02:49,320 --> 00:02:52,480
 But according to the Lighthouse Board, that report did not reach
 
 54
-00:02:49,980 --> 00:02:53,030
+00:02:52,480 --> 00:02:55,530
 them until after the men were found to be missing.
 
 55
-00:02:53,570 --> 00:02:55,610
+00:02:56,070 --> 00:02:58,110
 There was a second safety net.
 
 56
-00:02:55,610 --> 00:02:59,690
+00:02:58,110 --> 00:03:02,190
 On Lewis, a gamekeeper was paid to watch for the light every night.
 
 57
-00:02:59,690 --> 00:03:03,370
+00:03:02,190 --> 00:03:05,870
 In practice, his two teenage sons did much of the watching.
 
 58
-00:03:03,370 --> 00:03:05,330
+00:03:05,870 --> 00:03:07,830
 They saw the light on the twelfth.
 
 59
-00:03:05,330 --> 00:03:06,690
+00:03:07,830 --> 00:03:09,190
 Then nothing.
 
 60
-00:03:06,690 --> 00:03:09,210
+00:03:09,190 --> 00:03:11,710
 But haze often hid it for four or five nights in a
 
 61
-00:03:09,210 --> 00:03:12,100
+00:03:11,710 --> 00:03:14,600
 row, so at first, nobody worried.
 
 62
-00:03:12,640 --> 00:03:16,480
+00:03:15,140 --> 00:03:18,980
 The relief ship, the Hesperus, was due to sail on the twentieth.
 
 63
-00:03:16,480 --> 00:03:18,440
+00:03:18,980 --> 00:03:20,940
 Bad weather kept her in harbour.
 
 64
-00:03:18,440 --> 00:03:19,240
+00:03:20,940 --> 00:03:21,740
 One day.
 
 65
-00:03:19,240 --> 00:03:20,130
+00:03:21,740 --> 00:03:22,630
 Then another.
 
 66
-00:03:20,280 --> 00:03:21,970
+00:03:22,780 --> 00:03:24,470
 Christmas came and went.
 
 67
-00:03:22,950 --> 00:03:26,230
+00:03:25,450 --> 00:03:28,730
 James Ducat had wondered how soon anyone would act.
 
 68
-00:03:26,230 --> 00:03:27,840
+00:03:28,730 --> 00:03:30,340
 This was the answer.
 
 69
-00:03:29,410 --> 00:03:33,330
+00:03:31,910 --> 00:03:35,830
 The Hesperus reached the islands around noon on the twenty-sixth.
 
 70
-00:03:33,330 --> 00:03:35,010
+00:03:35,830 --> 00:03:37,510
 No flag was flying.
 
 71
-00:03:35,010 --> 00:03:37,130
+00:03:37,510 --> 00:03:39,630
 No one was waiting at the landing.
 
 72
-00:03:37,130 --> 00:03:40,130
+00:03:39,630 --> 00:03:42,630
 The captain sounded the whistle, then the siren.
 
 73
-00:03:40,130 --> 00:03:41,570
+00:03:42,630 --> 00:03:44,070
 He fired a rocket.
 
 74
-00:03:41,570 --> 00:03:43,180
+00:03:44,070 --> 00:03:45,680
 Nothing moved.
 
 75
-00:03:43,800 --> 00:03:46,890
+00:03:46,300 --> 00:03:49,390
 So Joseph Moore went ashore, alone.
 
 76
-00:03:47,470 --> 00:03:49,150
+00:03:49,970 --> 00:03:51,650
 He climbed to the lighthouse.
 
 77
-00:03:49,150 --> 00:03:50,630
+00:03:51,650 --> 00:03:53,130
 The gate was closed.
 
 78
-00:03:50,630 --> 00:03:52,760
+00:03:53,130 --> 00:03:55,260
 The outside door was closed.
 
 79
-00:03:52,790 --> 00:03:55,230
+00:03:55,290 --> 00:03:57,730
 Inside, the kitchen door stood open.
 
 80
-00:03:55,230 --> 00:03:57,630
+00:03:57,730 --> 00:04:00,130
 The fire had not been lit for days.
 
 81
-00:03:57,630 --> 00:03:59,070
+00:04:00,130 --> 00:04:01,570
 The clock had stopped.
 
 82
-00:03:59,070 --> 00:04:00,920
+00:04:01,570 --> 00:04:03,420
 The beds were empty.
 
 83
-00:04:01,500 --> 00:04:02,950
+00:04:04,000 --> 00:04:05,450
 Moore ran.
 
 84
-00:04:03,490 --> 00:04:06,850
+00:04:05,990 --> 00:04:09,350
 He came back with others from the ship, and they searched the building.
 
 85
-00:04:06,850 --> 00:04:08,130
+00:04:09,350 --> 00:04:10,630
 There was no one.
 
 86
-00:04:08,130 --> 00:04:10,290
+00:04:10,630 --> 00:04:12,790
 But there was no sign of panic either.
 
 87
-00:04:10,290 --> 00:04:11,490
+00:04:12,790 --> 00:04:13,990
 The lamp was clean.
 
 88
-00:04:11,490 --> 00:04:12,890
+00:04:13,990 --> 00:04:15,390
 The oil was full.
 
 89
-00:04:12,890 --> 00:04:16,090
+00:04:15,390 --> 00:04:18,590
 The pots and pans had been washed and the kitchen tidied.
 
 90
-00:04:16,090 --> 00:04:20,500
+00:04:18,590 --> 00:04:23,000
 Everything was ready for a night that the keepers never came back for.
 
 91
-00:04:21,080 --> 00:04:23,640
+00:04:23,580 --> 00:04:26,140
 That evening, the captain sent a telegram.
 
 92
-00:04:23,640 --> 00:04:27,890
+00:04:26,140 --> 00:04:30,390
 It began: "A dreadful accident has happened at Flannans."
 
 93
-00:04:28,470 --> 00:04:31,350
+00:04:30,970 --> 00:04:33,850
 And Moore, who had just lost his friends, was sent
 
 94
-00:04:31,350 --> 00:04:33,857
+00:04:33,850 --> 00:04:36,357
 back to the island with three volunteers.
 
 95
-00:04:33,857 --> 00:04:35,590
+00:04:36,357 --> 00:04:38,090
 The light had to burn.
 
 96
-00:04:35,590 --> 00:04:37,200
+00:04:38,090 --> 00:04:39,700
 That night, it did.
 
 97
-00:04:38,770 --> 00:04:43,220
+00:04:41,270 --> 00:04:45,720
 Muirhead arrived three days later and began working through the evidence.
 
 98
-00:04:44,000 --> 00:04:45,930
+00:04:46,500 --> 00:04:48,430
 First, when did it happen?
 
 99
-00:04:46,160 --> 00:04:48,880
+00:04:48,660 --> 00:04:51,380
 The logbook had been written up to the thirteenth.
 
 100
-00:04:48,880 --> 00:04:51,520
+00:04:51,380 --> 00:04:54,020
 Notes for the fourteenth, and for nine in the morning on the
 
 101
-00:04:51,520 --> 00:04:55,370
+00:04:54,020 --> 00:04:57,870
 fifteenth, were still in chalk on a slate, waiting to be copied.
 
 102
-00:04:55,600 --> 00:04:57,130
+00:04:58,100 --> 00:04:59,630
 The morning's work was done.
 
 103
-00:04:57,360 --> 00:05:01,050
+00:04:59,860 --> 00:05:03,550
 So the men had vanished on the afternoon of Saturday, the fifteenth.
 
 104
-00:05:02,030 --> 00:05:03,480
+00:05:04,530 --> 00:05:05,980
 Next, where?
 
 105
-00:05:03,630 --> 00:05:06,680
+00:05:06,130 --> 00:05:09,180
 At the east landing, every rope was in its place.
 
 106
-00:05:06,830 --> 00:05:09,080
+00:05:09,330 --> 00:05:11,580
 The west landing was a different world.
 
 107
-00:05:10,060 --> 00:05:12,470
+00:05:12,560 --> 00:05:14,970
 Iron railings were twisted out of shape.
 
 108
-00:05:12,540 --> 00:05:14,740
+00:05:15,040 --> 00:05:17,240
 A block of stone weighing more than a ton had
 
 109
-00:05:14,740 --> 00:05:16,870
+00:05:17,240 --> 00:05:19,370
 been moved and dropped onto the path.
 
 110
-00:05:17,100 --> 00:05:20,780
+00:05:19,600 --> 00:05:23,280
 A wooden box, used to store ropes and tackle, was gone.
 
 111
-00:05:20,780 --> 00:05:25,340
+00:05:23,280 --> 00:05:27,840
 That box had been wedged into a crevice one hundred and ten feet above the sea.
 
 112
-00:05:25,340 --> 00:05:28,230
+00:05:27,840 --> 00:05:30,730
 That is about the height of a ten-storey building.
 
 113
-00:05:28,770 --> 00:05:30,890
+00:05:31,270 --> 00:05:33,390
 A life buoy was missing too.
 
 114
-00:05:30,890 --> 00:05:34,970
+00:05:33,390 --> 00:05:37,470
 For a moment, Muirhead thought someone had grabbed it to save a drowning man.
 
 115
-00:05:34,970 --> 00:05:36,570
+00:05:37,470 --> 00:05:39,070
 Then he looked at its ropes.
 
 116
-00:05:36,570 --> 00:05:38,330
+00:05:39,070 --> 00:05:40,830
 They had not been untied.
 
 117
-00:05:38,330 --> 00:05:40,690
+00:05:40,830 --> 00:05:43,190
 Scraps of canvas still clung to them.
 
 118
-00:05:40,690 --> 00:05:42,660
+00:05:43,190 --> 00:05:45,160
 The sea had torn it away.
 
 119
-00:05:44,230 --> 00:05:46,320
+00:05:46,730 --> 00:05:48,820
 And then there were the clothes.
 
 120
-00:05:47,060 --> 00:05:50,020
+00:05:49,560 --> 00:05:52,520
 Ducat's sea boots and waterproof coat were gone.
 
 121
-00:05:50,020 --> 00:05:52,510
+00:05:52,520 --> 00:05:55,010
 So were Marshall's boots and oilskins.
 
 122
-00:05:52,580 --> 00:05:56,190
+00:05:55,080 --> 00:05:58,690
 Moore said they only dressed like that to go down to the landings.
 
 123
-00:05:56,770 --> 00:05:59,210
+00:05:59,270 --> 00:06:01,710
 But Donald McArthur's coat was still there.
 
 124
-00:05:59,210 --> 00:06:01,810
+00:06:01,710 --> 00:06:04,310
 It was the only one he ever wore outside.
 
 125
-00:06:01,810 --> 00:06:04,130
+00:06:04,310 --> 00:06:06,630
 In the middle of December, on an island in the North
 
 126
-00:06:04,130 --> 00:06:07,260
+00:06:06,630 --> 00:06:09,760
 Atlantic, he had gone out in his shirt sleeves.
 
 127
-00:06:07,840 --> 00:06:09,450
+00:06:10,340 --> 00:06:11,950
 Why would a man do that?
 
 128
-00:06:11,020 --> 00:06:13,420
+00:06:13,520 --> 00:06:15,920
 The public had plenty of ideas.
 
 129
-00:06:13,420 --> 00:06:14,860
+00:06:15,920 --> 00:06:17,360
 A sea serpent.
 
 130
-00:06:14,860 --> 00:06:16,300
+00:06:17,360 --> 00:06:18,800
 Foreign spies.
 
 131
-00:06:16,300 --> 00:06:18,350
+00:06:18,800 --> 00:06:20,850
 A ship full of ghosts.
 
 132
-00:06:19,130 --> 00:06:24,170
+00:06:21,630 --> 00:06:26,670
 In 1912, the poet Wilfrid Wilson Gibson published "Flannan Isle".
 
 133
-00:06:24,170 --> 00:06:28,090
+00:06:26,670 --> 00:06:30,590
 His searchers find an untouched meal and an overturned chair.
 
 134
-00:06:28,090 --> 00:06:29,810
+00:06:30,590 --> 00:06:32,310
 It is a haunting poem.
 
 135
-00:06:29,810 --> 00:06:33,460
+00:06:32,310 --> 00:06:35,960
 But neither detail appears in the reports of 1900.
 
 136
-00:06:34,080 --> 00:06:35,440
+00:06:36,580 --> 00:06:37,940
 Then came the logbook.
 
 137
-00:06:35,440 --> 00:06:37,720
+00:06:37,940 --> 00:06:40,220
 You will find it quoted everywhere.
 
 138
-00:06:37,720 --> 00:06:41,480
+00:06:40,220 --> 00:06:43,980
 Marshall describes the worst winds he has seen in twenty years.
 
 139
-00:06:41,480 --> 00:06:43,040
+00:06:43,980 --> 00:06:45,540
 Ducat is quiet.
 
 140
-00:06:43,040 --> 00:06:44,760
+00:06:45,540 --> 00:06:47,260
 McArthur is crying.
 
 141
-00:06:44,760 --> 00:06:46,440
+00:06:47,260 --> 00:06:48,940
 All three men pray.
 
 142
-00:06:46,440 --> 00:06:50,400
+00:06:48,940 --> 00:06:52,900
 And the final line reads: "Storm ended, sea calm.
 
 143
-00:06:50,400 --> 00:06:52,290
+00:06:52,900 --> 00:06:54,790
 God is over all."
 
 144
-00:06:52,870 --> 00:06:54,270
+00:06:55,370 --> 00:06:56,770
 It is chilling.
 
 145
-00:06:54,270 --> 00:06:55,950
+00:06:56,770 --> 00:06:58,450
 It is also fake.
 
 146
-00:06:55,950 --> 00:06:58,310
+00:06:58,450 --> 00:07:00,810
 The real log stopped on the thirteenth.
 
 147
-00:06:58,310 --> 00:07:01,270
+00:07:00,810 --> 00:07:03,770
 The invented entries have been traced to an American magazine from
 
 148
-00:07:01,270 --> 00:07:06,320
+00:07:03,770 --> 00:07:08,820
 1929, and the researcher Mike Dash exposed them as fiction.
 
 149
-00:07:06,980 --> 00:07:09,740
+00:07:09,480 --> 00:07:12,240
 Three real men had been turned into characters.
 
 150
-00:07:09,740 --> 00:07:12,030
+00:07:12,240 --> 00:07:14,530
 And the truth got harder to see.
 
 151
-00:07:13,600 --> 00:07:15,290
+00:07:16,100 --> 00:07:17,790
 So what did happen?
 
 152
-00:07:16,270 --> 00:07:17,960
+00:07:18,770 --> 00:07:20,460
 Muirhead's answer was simple.
 
 153
-00:07:18,110 --> 00:07:20,680
+00:07:20,610 --> 00:07:23,180
 The men went down to secure the box of ropes.
 
 154
-00:07:20,830 --> 00:07:24,910
+00:07:23,330 --> 00:07:27,410
 A wave far larger than the rest climbed the rock, rose above them,
 
 155
-00:07:24,910 --> 00:07:29,080
+00:07:27,410 --> 00:07:31,580
 and came down with, in his words, "resistless force."
 
 156
-00:07:29,620 --> 00:07:31,270
+00:07:32,120 --> 00:07:33,770
 He also considered the wind.
 
 157
-00:07:31,420 --> 00:07:33,110
+00:07:33,920 --> 00:07:35,610
 But it was blowing from the west.
 
 158
-00:07:33,180 --> 00:07:35,750
+00:07:35,680 --> 00:07:38,250
 It would have pushed them inland, not out to sea.
 
 159
-00:07:36,890 --> 00:07:39,460
+00:07:39,390 --> 00:07:41,960
 Later researchers added a possible motive.
 
 160
-00:07:39,610 --> 00:07:43,010
+00:07:42,110 --> 00:07:45,510
 Marshall had reportedly once been fined five shillings,
 
 161
-00:07:43,010 --> 00:07:45,460
+00:07:45,510 --> 00:07:47,960
 after his equipment was washed away in a gale.
 
 162
-00:07:45,690 --> 00:07:49,220
+00:07:48,190 --> 00:07:51,720
 If so, he had a reason to go down and save that box.
 
 163
-00:07:49,960 --> 00:07:54,000
+00:07:52,460 --> 00:07:56,500
 The west landing also sits in a narrow inlet that ends in a cave.
 
 164
-00:07:54,000 --> 00:07:59,090
+00:07:56,500 --> 00:08:01,590
 In heavy seas, water can rush in and burst back out with tremendous force.
 
 165
-00:07:59,670 --> 00:08:01,750
+00:08:02,170 --> 00:08:04,250
 And that might explain the coat.
 
 166
-00:08:01,750 --> 00:08:04,350
+00:08:04,250 --> 00:08:06,850
 Perhaps McArthur saw something from above.
 
 167
-00:08:04,350 --> 00:08:08,510
+00:08:06,850 --> 00:08:11,010
 Perhaps huge waves were rolling in, and two men below had their backs to them.
 
 168
-00:08:08,510 --> 00:08:10,070
+00:08:11,010 --> 00:08:12,570
 There was no time for a coat.
 
 169
-00:08:10,070 --> 00:08:11,280
+00:08:12,570 --> 00:08:13,780
 He ran.
 
 170
-00:08:11,860 --> 00:08:12,900
+00:08:14,360 --> 00:08:15,400
 It fits.
 
 171
-00:08:12,900 --> 00:08:14,380
+00:08:15,400 --> 00:08:16,880
 But it is a guess.
 
 172
-00:08:14,380 --> 00:08:18,220
+00:08:16,880 --> 00:08:20,720
 The closed gate and the closed door do not fit as neatly, because a man
 
 173
-00:08:18,220 --> 00:08:21,460
+00:08:20,720 --> 00:08:23,960
 running for his friends' lives rarely stops to shut them.
 
 174
-00:08:21,460 --> 00:08:25,310
+00:08:23,960 --> 00:08:27,810
 No bodies were ever found, and no one alive saw what happened.
 
 175
-00:08:26,880 --> 00:08:29,280
+00:08:29,380 --> 00:08:31,780
 In his report, Muirhead returned to that
 
 176
-00:08:29,280 --> 00:08:31,920
+00:08:31,780 --> 00:08:34,420
 conversation with Ducat about the signal.
 
 177
-00:08:31,920 --> 00:08:34,000
+00:08:34,420 --> 00:08:36,500
 He wondered whether the keepers should raise a
 
 178
-00:08:34,000 --> 00:08:36,490
+00:08:36,500 --> 00:08:38,990
 daily sign to say that all was well.
 
 179
-00:08:37,030 --> 00:08:38,750
+00:08:39,530 --> 00:08:41,250
 He decided against it.
 
 180
-00:08:38,750 --> 00:08:41,590
+00:08:41,250 --> 00:08:44,090
 The haze would hide it too often, and the families watching
 
 181
-00:08:41,590 --> 00:08:44,110
+00:08:44,090 --> 00:08:46,610
 from shore would be frightened for nothing.
 
 182
-00:08:44,110 --> 00:08:47,470
+00:08:46,610 --> 00:08:49,970
 On this occasion, he wrote, it would have been of no use.
 
 183
-00:08:47,470 --> 00:08:49,590
+00:08:49,970 --> 00:08:52,090
 No daytime signal could have been seen from the
 
 184
-00:08:49,590 --> 00:08:52,280
+00:08:52,090 --> 00:08:54,780
 seventh of December to the twenty-ninth.
 
 185
-00:08:52,820 --> 00:08:54,420
+00:08:55,320 --> 00:08:56,920
 He was probably right.
 
 186
-00:08:54,420 --> 00:08:58,230
+00:08:56,920 --> 00:09:00,730
 By the time the light went out, nobody could have saved those men.
 
 187
-00:08:58,810 --> 00:09:01,570
+00:09:01,310 --> 00:09:04,070
 But for eleven nights, the light was out, and the
 
 188
-00:09:01,570 --> 00:09:03,860
+00:09:04,070 --> 00:09:06,360
 people who needed to know did not.
 
 189
-00:09:03,930 --> 00:09:07,140
+00:09:06,430 --> 00:09:09,640
 That is the part of this story that needs no ghosts.
 
 190
-00:09:07,960 --> 00:09:09,160
+00:09:10,460 --> 00:09:11,660
 James Ducat.
 
 191
-00:09:09,160 --> 00:09:10,360
+00:09:11,660 --> 00:09:12,860
 Thomas Marshall.
 
 192
-00:09:10,360 --> 00:09:11,570
+00:09:12,860 --> 00:09:14,070
 Donald McArthur.
 
 193
-00:09:12,710 --> 00:09:15,790
+00:09:15,210 --> 00:09:18,290
 The lighthouse was automated in 1971.
 
 194
-00:09:15,790 --> 00:09:17,040
+00:09:18,290 --> 00:09:19,540
 No one lives there now.
 
 195
-00:09:17,190 --> 00:09:21,200
+00:09:19,690 --> 00:09:23,700
 But every thirty seconds, two white flashes still cross the water.
 
 196
-00:09:22,340 --> 00:09:26,270
+00:09:24,840 --> 00:09:28,770
 If you know a detail we missed, leave it in the comments, with your source.
 
 197
-00:09:26,340 --> 00:09:29,390
+00:09:28,840 --> 00:09:31,890
 And tell us which disappearance we should look into next.
 
