@@ -1,0 +1,8 @@
+import fs from 'fs';import {feature} from 'topojson-client';import {geoAzimuthalEqualArea,geoPath,geoDistance} from 'd3-geo';
+const rd=n=>{const w=JSON.parse(fs.readFileSync(`node_modules/world-atlas/land-${n}.json`));return feature(w,w.objects.land)};
+const N={carey:[-72.55,76.72],clarence:[-77.9,76.78],faraday:[+process.argv[3]||-76.7,+process.argv[4]||77.85],foulke:[-72.7,78.3],north:[-72.0,77.33],york:[-66.4,75.92],godhavn:[-53.54,69.25],stjohns:[-52.71,47.56],sthlm:[18.07,59.33],gbg:[11.97,57.7],liverpool:[-3.0,53.4],ellesmere:[-79.5,78.6],gron:[-69.6,76.9]};
+const suz=(f)=>({type:'MultiPolygon',coordinates:(f.features||[f]).flatMap(f=>f.geometry.type=='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates).filter(c=>c[0].some(([x,y])=>x>-115&&x<-10&&y>71))});
+const mk=(n,rot,sc,ext)=>{const p=geoAzimuthalEqualArea().rotate(rot).scale(sc).translate([960,540]).clipExtent(ext).precision(.3);const d=geoPath(p).digits(1)(n=='10m'?suz(rd(n)):rd(n));return{d,P:Object.fromEntries(Object.entries(N).map(([k,c])=>[k,p(c).map(v=>+v.toFixed(1))]))}};
+const Y=mk('10m',[74,-77.2],25484*.75,[[-900,-900],[2900,2900]]),G=mk('50m',[42,-66],1750,[[-500,-500],[2500,1700]]);
+fs.writeFileSync(process.argv[2],'window.HARITA='+JSON.stringify({Y,G}));
+const km=(a,b)=>(geoDistance(N[a],N[b])*6371).toFixed(0);console.log('carey-clarence',km('carey','clarence'),'carey-foulke',km('carey','foulke'),'carey-north',km('carey','north'),'carey-gron',km('carey','gron'),Y.d.length,G.d.length,Y.P,G.P)
